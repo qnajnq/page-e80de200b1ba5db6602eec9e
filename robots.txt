@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-be7b35e26e.vlggm.cn/sitemap.xml
